@@ -6,8 +6,13 @@ Loop, {
         b := 0
         Break
     }
+<<<<<<< HEAD
 Click 680, 285
 Sleep,  2000
+=======
+Click 780, 295
+Sleep,  1800
+>>>>>>> bc3cf87 (изменил тайминги по двум позициям)
 Send, ^{End}
 Sleep, 760
 Click 720, 854
