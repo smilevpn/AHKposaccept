@@ -7,9 +7,9 @@ Loop, {
         Break
     }
 Click 780, 295
-Sleep,  2000
+Sleep,  1800
 Send, ^{End}
-Sleep, 500
+Sleep, 760
 Click 720, 854
 Sleep,  1000
 Send, ^{Home}
