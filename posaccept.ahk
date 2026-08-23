@@ -6,7 +6,7 @@ Loop, {
         b := 0
         Break
     }
-Click 780, 295
+Click 680, 285
 Sleep,  2000
 Send, ^{End}
 Sleep, 500
